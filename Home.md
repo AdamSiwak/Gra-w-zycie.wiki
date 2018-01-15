@@ -14,34 +14,22 @@ Mapa składa się z kwadratów, na których mogą znajdować się następujące 
 
 <b>Parametry dinozaura:</b>
 - wiek
-- energia
 - prędkość
-- zasięg widzenia
-- kąt widzenia
 - poziom głodu
 - poziom pragnienia
-
-<b>Dodatkowe parametry drapieżnika:</b>
-- siła
-- głośność
-
-<b>Dodatkowe parametry roślinożercy:</b>
-- obrona
-- słuch
-- lokalizacja ostatnio widzianej kryjówki
+- maksymalny poziom głodu
 
 ---
 
 <b>Zachowania dinozaura:</b>
+- jeśli jest zbyt stary - umiera
 - jeśli jest spragniony - szuka wody, ignoruje jedzenie
 - jeśli jest głodny - szuka jedzenia
 - jeśli nie jest głodny ani spragniony, a widzi innego dinozaura tego samego gatunku - reprodukcja
-- jeśli widzi jedzenie, nawet, gdy nie jest głodny - je
+- w innych przypadku porusza sie do losowych współrzednych 
 
 <b>Zachowania drapieżnika:</b>
-- jeśli w jego polu widzenia jest roślinożerca - porusza się w jego stronę i atakuje
-- jeśli jest głodny - bardziej zdesperowany, szybciej się porusza
+- jeśli jest głodny wyszukuje lokalizację nieukrytego w jaskini roślinożercy - porusza się w jego stronę i atakuje
 
 <b>Zachowania roślinożercy:</b>
-- jeśli usłyszy drapieżnika - zdesperowany, szybciej się porusza, ale też szybciej traci energię, biegnie do ostatnio widzianej kryjówki (jeśli nie znalazł, to na oślep)
-- jeśli schowa się do kryjówki, wychodzi z niej gdy zgłodnieje lub z powodu pragnienia
+- jeśli jest zagrożony ucieka do jaskini
